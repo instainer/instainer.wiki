@@ -14,6 +14,8 @@ Create a container using instainer cli add -v parameter to create a Git reposito
 
     instainer run -v /usr/share/nginx/html nginx
 
+![Container Details](http://beta.instainer.com/docs/instainer-cli.png)
+
 Copy Git URL and Git access information from response;
 
     ------------Git Information------------
