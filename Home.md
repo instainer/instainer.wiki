@@ -10,7 +10,7 @@
 
 After creating container on instainer automatically creates a Git repo and Git user for your volumes and pushes volume data to repository. You can easily clone Git repo and make changes then push them to back Instainer Git Repo. After pushing your changes instainer detects changes and deploys your changes to your container. 
 
-Create a container using instainer cli, add -v parameter to create a Git repository for specified directory.
+Create a container using instainer cli add -v parameter to create a Git repository for specified directory.
 
     instainer run -v /usr/share/nginx/html nginx
 
