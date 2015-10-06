@@ -51,6 +51,9 @@ Open [beta.instainer.com](http://beta.instainer.com) and Sign in with GitHub and
 ### Download package
 [https://github.com/instainer/instainer/releases/download/v1.0.0-beta/instainer-linux-amd64.tar.gz](https://github.com/instainer/instainer/releases/download/v1.0.0-beta/instainer-linux-amd64.tar.gz)
 
+##Extract instainer-linux-amd64.tar.gz
+
+    tar -xzvf instainer-linux-amd64.zip
 
 ###Get API Key
 
@@ -64,7 +67,6 @@ Open [beta.instainer.com](http://beta.instainer.com) and Sign in with GitHub and
 
     instainer help
     instainer run nginx
-
 
 
 
