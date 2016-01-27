@@ -53,7 +53,7 @@ Open [beta.instainer.com](http://beta.instainer.com) and Sign in with GitHub and
 
 ##Extract instainer-linux-amd64.tar.gz
 
-    tar -xzvf instainer-linux-amd64.zip
+    tar -xzvf instainer-linux-amd64.tar.gz
 
 ###Get API Key
 
