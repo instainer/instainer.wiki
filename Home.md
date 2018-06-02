@@ -6,7 +6,7 @@
 
 
 
-#Accessing Container Data
+# Accessing Container Data
 
 After creating container on instainer automatically creates a Git repo and Git user for your volumes and pushes volume data to repository. You can easily clone Git repo and make changes then push them to back Instainer Git Repo. After pushing your changes instainer detects changes and deploys your changes to your container. 
 
@@ -42,12 +42,12 @@ Check your nginx container via web browser
 
 
 
-#Instainer REST API Documentation
+# Instainer REST API Documentation
 
-###Run container
+### Run container
     POST http://api.instainer.com/container/run?image=nginx
 	
-###Run container with custom parameters
+### Run container with custom parameters
     POST http://api.instainer.com/container/run?image=nginx
     {
         volumeDirs: [
@@ -63,41 +63,41 @@ volumeDirs: Defined dirs will be deployable over Git
 
 envVars: Will be use when running container
 	
-###Image Search
+### Image Search
     GET http://api.instainer.com/container/search?image=nginx
 
-###Docker Compose Up
+### Docker Compose Up
     POST http://api.instainer.com/compose/up
     Request Body : docker-compose.yml content
 
 
-###Container Logs
+### Container Logs
     GET http://api.instainer.com/container/CONTAINER_ID/logs
 
-#Instainer CLI Commands
+# Instainer CLI Commands
 
-##Basic Commands
+## Basic Commands
 
-###Running a container
+### Running a container
 	instainer run nginx
 
-###Listing containers
+### Listing containers
 	instainer ps
 
-###Custom volume management
+### Custom volume management
     instainer run -v /var/www/html nginx
 
-###Custom environment variables
+### Custom environment variables
     instainer run -e MYSQL_ROOT_PASSWORD=v3rys3cR3t mysql
 
-##Compose Commands
-###Running containers with docker-compose.yml
+## Compose Commands
+### Running containers with docker-compose.yml
     instainer compose up docker-compose.yml
 
-##Container Commands
-###Accessing logs	
+## Container Commands
+### Accessing logs	
     instainer logs  <CONTAINER_ID>
-###Executing commands on container
+### Executing commands on container
     instainer exec <CONTAINER_ID> command
-###Access to container’s bash
+### Access to container’s bash
     instainer bash <CONTAINER_ID>
