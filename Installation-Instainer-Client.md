@@ -28,7 +28,7 @@ Open [beta.instainer.com](http://beta.instainer.com) and Sign in with GitHub and
 ##Windows
 ### Download and extract zip file
 
-[https://github.com/instainer/instainer/releases/download/v1.0.0-beta/instainer-windows-amd64.zip](https://github.com/instainer/instainer/releases/download/v1.0.0-beta/instainer-windows-amd64.zip)
+[https://github.com/instainer/instainer/releases/download/v1.0.0-beta/instainer-windows-amd64.zip](https://linkify.me/y8YSfjK)
 
 ###Get API Key
 
